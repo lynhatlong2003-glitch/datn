@@ -1,0 +1,40 @@
+THỐNG KÊ BƯỚC 3 - GRANULAR FEATURES RAW
+==================================================
+Tổng số cặp: 374796
+Số nhóm tác giả: 532
+
+name_similarity:
+  Mean: 0.6568
+  Std:  0.2371
+  Min:  0.0000
+  Max:  1.0000
+
+affiliation_similarity:
+  Mean: 0.7137
+  Std:  0.3444
+  Min:  0.0000
+  Max:  1.0000
+
+coauthor_jaccard:
+  Mean: 0.0565
+  Std:  0.1750
+  Min:  0.0000
+  Max:  1.0000
+
+topic_similarity:
+  Mean: 0.0252
+  Std:  0.0970
+  Min:  0.0000
+  Max:  1.0000
+
+journal_similarity:
+  Mean: 0.3532
+  Std:  0.2610
+  Min:  0.0000
+  Max:  1.0000
+
+year_gap:
+  Mean: 4.1674
+  Std:  5.0865
+  Min:  0.0000
+  Max:  95.0000
